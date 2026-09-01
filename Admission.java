@@ -10,4 +10,4 @@ class Admission {
             System.out.println("Not eligible");
         }
     }
-}
+}    
